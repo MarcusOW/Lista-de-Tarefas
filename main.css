@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+
+.container h1 {
+    margin: 30px;
+    font-size: 40px;
+}
+
+.container form {
+    margin-bottom: 35px;
+}
+
+.caixa {
+    padding: 10px;
+    font-size: 17px;
+}
+
+.botao {
+    padding: 10px;
+    cursor: pointer;
+    font-size: 17   px;
+}
+
+.lista {
+    cursor: pointer;
+    font-size: 25px;
+}
+
+.riscar {
+    text-decoration: line-through;
+}
